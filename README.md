@@ -1,33 +1,12 @@
 <!-- Profile README for https://github.com/tsegazeab86 (keep the assets folder beside this file) -->
 
 <div align="center">
-<img src="assets/header.svg" alt="Tsegaye Mekonen" width="100%"/>
+<img src="assets/header.svg" alt="Tsegaye Mekonnen" width="100%"/>
 </div>
 
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=40E0D0&center=true&vCenter=true&width=620&lines=Full-Stack+Web+Developer;React+%7C+Node.js+%7C+PostgreSQL;Learn.+Build.+Improve." alt="Typing animation"/>
 </div>
-
-<p align="center">
-<a href="https://github.com/tsegazeab86" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/badge/GitHub-View_Profile-24292e?style=flat-square&logo=github&logoColor=white&labelColor=0a1a3a" alt="GitHub"/>
-</a>
-<a href="https://t.me/Tsegazeab2020" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/badge/Telegram-Chat-229ed9?style=flat-square&logo=telegram&logoColor=white&labelColor=0a1a3a" alt="Telegram"/>
-</a>
-<a href="https://www.linkedin.com/in/tsegish86/" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0a1a3a" alt="LinkedIn"/>
-</a>
-<a href="https://x.com/tsegazeab2020t" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/badge/X-Follow-000000?style=flat-square&logo=x&logoColor=white&labelColor=0a1a3a" alt="X"/>
-</a>
-<a href="mailto:tsegazeab860@gmail.com" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/badge/Gmail-Email_Me-ea4335?style=flat-square&logo=gmail&logoColor=white&labelColor=0a1a3a" alt="Gmail"/>
-</a>
-<a href="https://wa.me/251970044044" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/badge/WhatsApp-Message-25d366?style=flat-square&logo=whatsapp&logoColor=white&labelColor=0a1a3a" alt="WhatsApp"/>
-</a>
-</p>
 
 
 
@@ -59,12 +38,7 @@
 
 
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,nodejs,express,postgres,git,github,vscode" alt="Skill icons"/>
-
-
-
-
-<b>FRONTEND</b>
+<img src="assets/g_frontend.svg" alt="Frontend" width="100%"/>
 
 
 <img src="https://img.shields.io/badge/HTML5-e44d26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
@@ -76,7 +50,7 @@
 
 
 
-<b>BACKEND</b>
+<img src="assets/g_backend.svg" alt="Backend" width="100%"/>
 
 
 <img src="https://img.shields.io/badge/Node.js-3c873a?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
@@ -85,7 +59,7 @@
 
 
 
-<b>DATABASE</b>
+<img src="assets/g_database.svg" alt="Database" width="100%"/>
 
 
 <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
@@ -94,7 +68,7 @@
 
 
 
-<b>TOOLS</b>
+<img src="assets/g_tools.svg" alt="Tools" width="100%"/>
 
 
 <img src="https://img.shields.io/badge/Git-f05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
@@ -151,21 +125,6 @@
 
 
 <div align="center">
-<img src="assets/t_stats.svg" alt="GitHub stats" width="100%"/>
-
-
-
-
-<img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=tsegazeab86&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a1a3a&title_color=40e0d0&icon_color=40e0d0" />
-<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tsegazeab86&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a1a3a&title_color=40e0d0" />
-
-
-<img alt="Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=tsegazeab86&theme=tokyonight&hide_border=true&background=0a1a3a&ring=40e0d0&fire=40e0d0&currStreakLabel=40e0d0" />
-</div>
-
-
-
-<div align="center">
 <img src="assets/t_strengths.svg" alt="Core strengths" width="100%"/>
 
 
@@ -204,27 +163,42 @@
 
 
 <div align="center">
-<h3>🌐 Find me on social media</h3>
+<img src="assets/t_stats.svg" alt="GitHub stats" width="100%"/>
+
+
+
+
+<img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=tsegazeab86&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a1a3a&title_color=40e0d0&icon_color=40e0d0" />
+<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tsegazeab86&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a1a3a&title_color=40e0d0" />
+
+
+<img alt="Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=tsegazeab86&theme=tokyonight&hide_border=true&background=0a1a3a&ring=40e0d0&fire=40e0d0&currStreakLabel=40e0d0" />
+</div>
+
+
+
+<div align="center">
+<h3>🌐 Social media</h3>
 </div>
 
 <p align="center">
-<a href="https://github.com/tsegazeab86" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/badge/GitHub-View_Profile-24292e?style=for-the-badge&logo=github&logoColor=white&labelColor=0a1a3a" alt="GitHub"/>
+<a href="https://github.com/tsegazeab86" target="_blank" rel="noopener noreferrer" title="GitHub">
+<img src="https://img.shields.io/badge/%20%20-24292e?style=for-the-badge&logo=github&logoColor=white&labelColor=24292e" alt="GitHub" height="42"/>
 </a>
-<a href="https://t.me/Tsegazeab2020" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/badge/Telegram-Chat-229ed9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0a1a3a" alt="Telegram"/>
+<a href="https://t.me/Tsegazeab2020" target="_blank" rel="noopener noreferrer" title="Telegram">
+<img src="https://img.shields.io/badge/%20%20-229ed9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=229ed9" alt="Telegram" height="42"/>
 </a>
-<a href="https://www.linkedin.com/in/tsegish86/" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a1a3a" alt="LinkedIn"/>
+<a href="https://www.linkedin.com/in/tsegish86/" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+<img src="https://img.shields.io/badge/%20%20-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a66c2" alt="LinkedIn" height="42"/>
 </a>
-<a href="https://x.com/tsegazeab2020t" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=0a1a3a" alt="X"/>
+<a href="https://x.com/tsegazeab2020t" target="_blank" rel="noopener noreferrer" title="X">
+<img src="https://img.shields.io/badge/%20%20-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=000000" alt="X" height="42"/>
 </a>
-<a href="mailto:tsegazeab860@gmail.com" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/badge/Gmail-Email_Me-ea4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a1a3a" alt="Gmail"/>
+<a href="mailto:tsegazeab860@gmail.com" target="_blank" rel="noopener noreferrer" title="Gmail">
+<img src="https://img.shields.io/badge/%20%20-ea4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=ea4335" alt="Gmail" height="42"/>
 </a>
-<a href="https://wa.me/251970044044" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/badge/WhatsApp-Message-25d366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0a1a3a" alt="WhatsApp"/>
+<a href="https://wa.me/251970044044" target="_blank" rel="noopener noreferrer" title="WhatsApp">
+<img src="https://img.shields.io/badge/%20%20-25d366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=25d366" alt="WhatsApp" height="42"/>
 </a>
 </p>
 
