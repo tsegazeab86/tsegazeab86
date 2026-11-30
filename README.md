@@ -3,30 +3,7 @@
 <div align="center">
 <img src="assets/header.svg" alt="Tsegaye Mekonen" width="100%"/>
 </div>
-
-<p align="center">
-<a href="https://github.com/tsegazeab86" target="_blank" rel="noopener noreferrer">
-<img src="assets/c_github.svg" alt="GitHub" width="185"/>
-</a>
-<a href="https://t.me/Tsegazeab2020" target="_blank" rel="noopener noreferrer">
-<img src="assets/c_telegram.svg" alt="Telegram" width="185"/>
-</a>
-<a href="https://www.linkedin.com/in/tsegish86/" target="_blank" rel="noopener noreferrer">
-<img src="assets/c_linkedin.svg" alt="LinkedIn" width="185"/>
-</a>
-<a href="https://x.com/tsegazeab2020t" target="_blank" rel="noopener noreferrer">
-<img src="assets/c_x.svg" alt="Twitter / X" width="185"/>
-</a>
-<a href="mailto:tsegazeab860@gmail.com" target="_blank" rel="noopener noreferrer">
-<img src="assets/c_email.svg" alt="Email" width="185"/>
-</a>
-<a href="https://wa.me/251970044044" target="_blank" rel="noopener noreferrer">
-<img src="assets/c_whatsapp.svg" alt="WhatsApp" width="185"/>
-</a>
-</p>
-
-
-
+ 
 <div align="center">
 <img src="assets/t_about.svg" alt="Who am I" width="100%"/>
 
